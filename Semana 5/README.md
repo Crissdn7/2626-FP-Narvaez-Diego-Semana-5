@@ -4,9 +4,6 @@
 ## Descripción del proyecto
 Este sistema ha sido desarrollado como parte de la asignatura de Programación Orientada a Objetos. El objetivo principal es la implementación de un sistema básico de gestión para un restaurante, permitiendo registrar productos (como platos o bebidas) y clientes de forma organizada. El software demuestra la capacidad de estructurar datos y lógica mediante clases, atributos y métodos, asegurando una correcta gestión de la información.
 
-## Estructura del proyecto
-El proyecto está organizado siguiendo una estructura modular para facilitar el mantenimiento y la escalabilidad:
-![img.png](img.png)
 
 ## Tipos de Datos Utilizados
 Para asegurar la integridad de la información, se han aplicado los tipos de datos básicos de Python en los atributos de las clases:
